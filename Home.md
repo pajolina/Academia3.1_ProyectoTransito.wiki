@@ -108,7 +108,8 @@ python manage.py runserver
 ``` 
 imagen10
 imagen8
+
 17) En el navegador se presenta al admin con las entidades.
 imagen12
 
-![](file:///home/paola/imagenes%20de%20github/imagen1.png)
+![](home:///home/paola/imagenes%20de%20github/imagen1.png)
