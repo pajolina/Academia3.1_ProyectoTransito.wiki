@@ -84,6 +84,7 @@ python manage.py inspectdb > mimodelo.py
 imagen9
 
 imagen11
+
 13) Creamos las Aplicación en este caso se llama autos.
 ```
 python manage.py startapp autos
