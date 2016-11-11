@@ -33,12 +33,12 @@ sudo easy_install virtualenv
 ```
 4) Se crea una carpeta en su pc para luego crear un entorno con el siguientes comandos. 
 ```
-virtualenv  /home/paola/entorno/entorno1
+virtualenv  /home/paola/misentornos/entorno1
 ```
 
 5) Para activa el entorno. 
 ```
-source  /home/paola/misentorno/entorno1/bin/activate 
+source  /home/paola/misentornos/entorno1/bin/activate 
 **Nota:** para desactivarlo colocar el comando deactivate
 ```
 
@@ -75,31 +75,36 @@ django-admin startproject transito_ec
 ```
 11) Configuramos la base de datos en el settings.py.
   
-imagen4
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen4.png)
 
-12) Con este comando inspectdb realiza una introspección de la base de datos a la que apunta tu archivo de configuración en este caso mimodelo.py
+12) Con este comando inspectdb realiza una inspección de la base de datos a la que apunta tu archivo de configuración en este caso mimodelo.py
 
 ```
 python manage.py inspectdb > mimodelo.py
 ``` 
-imagen9
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen9.png)
 
-imagen11
 
-13) Creamos las Aplicación en este caso se llama autos.
+14) Creamos las Aplicación en este caso se llama autos.
 ```
 python manage.py startapp autos
 ``` 
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen5.png)
 
-imagen5
-14) Agregamos la Aplicación en el settings.py.
+15) La aplicación autos ya creada en la carpeta transito_ec
 
-imagen6
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen11.png)
 
-15) Copiamos el mimodelo.py en el models.py de la Aplicacion (autos).
-imagen7
+16) Agregamos la Aplicación en el settings.py.
 
-16) Inspeccionamos a la base de datos con los siguientes comandos.
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen6.png)
+
+
+17) Copiamos el mimodelo.py en el models.py de la Aplicacion (autos).
+
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen7.png)
+
+18) Inspeccionamos a la base de datos con los siguientes comandos.
 
 ```
 python manage.py makemigrations autos
@@ -107,12 +112,14 @@ python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
 ``` 
-imagen10
-imagen8
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen10.png)
 
-17) En el navegador se presenta al admin con las entidades.
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen8.png)
 
-imagen12
 
-![](https://photos-3.dropbox.com/t/2/AABKR6boiLc6JndSCdfiKWy8AjAR7miQ-ZPBGVMKVNpaGA/12/480411433/png/32x32/1/_/1/2/imagen1.png/EO2kt_IDGIQDIAcoBw/EfVrZCS4WG-y1cEbjd77Vh63FEA6kK-MsdMlmyHHKs8?size=1280x960&size_mode=3)
+20) En el navegador se presenta al admin con las entidades.
+
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen12.png)
+
+
 
