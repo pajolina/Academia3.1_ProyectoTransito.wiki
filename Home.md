@@ -91,7 +91,7 @@ python manage.py startapp autos
 ``` 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen5.png)
 
-15) La aplicación autos ya creada en la carpeta transito_ec
+15) La aplicación autos ya creada dentro del proyecto transito_ec
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen11.png)
 
@@ -117,7 +117,7 @@ python manage.py runserver
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen8.png)
 
 
-20) En el navegador se presenta al admin con las entidades.
+19) En el navegador se presenta al admin con las entidades.
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen12.png)
 
