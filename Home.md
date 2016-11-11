@@ -61,13 +61,15 @@ create database base_transito owner postgres:
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen2.png)
 
+### 3.1 Importación de la Base de Datos:
+
 9) Importamos la base de datos teniendo el sql.
 ```
 psql -U postgres -W -h localhost base_transito < /home/paola/base-respaldo-sql
 ``` 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen3.png)
 
-### 4. Creación del proyecto en Django:
+### 3.2. Creación del proyecto en Django:
 
 10) Activado el entorno ingresamos a la carpeta misdjangos donde tendremos el proyecto y ejecutamos el siguiente comando.
 ```
@@ -76,6 +78,8 @@ django-admin startproject transito_ec
 11) Configuramos la base de datos en el settings.py.
   
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen4.png)
+
+### 3.3. Empleo de inspectdb:
 
 12) Con este comando inspectdb realiza una inspección de la base de datos a la que apunta tu archivo de configuración en este caso mimodelo.py
 
@@ -95,14 +99,16 @@ python manage.py startapp autos
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen11.png)
 
-16) Agregamos la Aplicación en el settings.py.
+16) Copiamos el mimodelo.py en el models.py de la Aplicacion (autos).
+
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen7.png)
+
+
+17) Agregamos la Aplicación autos en el archivo settings.py del proyecto transito_ec.
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen6.png)
 
 
-17) Copiamos el mimodelo.py en el models.py de la Aplicacion (autos).
-
-![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen7.png)
 
 18) Inspeccionamos a la base de datos con los siguientes comandos.
 
