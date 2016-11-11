@@ -121,10 +121,12 @@ python manage.py runserver
 ``` 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen10.png)
 
+18) Imagen donde migramos y todo sale con exito.
+
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen8.png)
 
 
-18) En el navegador se presenta al admin con las entidades.
+19) En el navegador se presenta al admin con las entidades.
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen12.png)
 
