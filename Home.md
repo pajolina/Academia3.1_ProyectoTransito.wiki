@@ -58,24 +58,50 @@ psql -U postgres
 psql -U postgres
 create database base_transito owner postgres:
 ``` 
-9) Luego de hacer todas estas instalaciones ingresamos a postgres para crear la base de datos Transito.
-```
-psql -U postgres
-create database base_transito owner postgres:
+
+(imagen1)
+
 ``` 
-![](file:///home/paola/imagenes%20de%20github/basededatos.png)
-10) Importamos la base de datos teniendo el sql.
+
+9) Importamos la base de datos teniendo el sql.
 ```
 psql -U postgres -W -h localhost base_transito < /home/paola/base-respaldo-sql
 ``` 
 
 ### 4. Creación del proyecto en Django:
 
-11) Activado el entorno ingresamos a la carpeta misdjangos donde tendremos el proyecto y ejecutamos el siguiente comando.
+10) Activado el entorno ingresamos a la carpeta misdjangos donde tendremos el proyecto y ejecutamos el siguiente comando.
 ```
 django-admin startproject transito_ec
 ```
-12) Activado el entorno ingresamos a la carpeta misdjangos donde tendremos el proyecto y ejecutamos el siguiente comando.
+11) Configuramos la base de datos en el settings.py.
+  
+imagen
+
+12) Con este comando inspectdb realiza una introspección de la base de datos a la que apunta tu archivo de configuración en este caso mimodelo.py
+
 ```
-django-admin startproject transito_ec
+python manage.py inspectdb > mimodelo.py
 ``` 
+
+13) Creamos las Aplicación en es caso se llama autos.
+```
+python manage.py startapp autos
+``` 
+14) Agregamos la Aplicación en el settings.py.
+
+imagen
+
+15) Copiamos el mimodelo.py en el models.py de la Aplicacion (autos).
+imagen
+
+16) Inspeccionamos a la base de datos con los siguientes comandos.
+
+```
+python manage.py makemigrations autos
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+``` 
+17) En el navegador se presenta al admin con las entidades.
+imagen
