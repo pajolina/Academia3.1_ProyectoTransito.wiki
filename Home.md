@@ -36,14 +36,13 @@ sudo easy_install virtualenv
 virtualenv  /home/paola/entorno/entorno1
 ```
 
-![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen1.png)
-
 5) Para activa el entorno. 
 ```
-source  /home/paola/entorno/entorno1/bin/activate 
+source  /home/paola/misentorno/entorno1/bin/activate 
 **Nota:** para desactivarlo colocar el comando deactivate
-
 ```
+
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen1.png)
 6) Dentro del entorno instalar ipython y Django. 
 ```
 pip install django==1.8
