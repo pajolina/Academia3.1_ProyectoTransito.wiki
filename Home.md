@@ -43,9 +43,36 @@ source  /home/paola/entorno/entorno1/bin/activate
 Nota para desactivarlo colocar el comando deactivate
 
 ```
-6) Dentro del entorno instalar. 
+6) Dentro del entorno instalar ipython y Django. 
 ```
 pip install django==1.8
 pip install ipython
 pip install psycopg2
 ```
+7) Luego de hacer todas estas instalaciones ingresamos a postgres.
+```
+psql -U postgres
+``` 
+8) Luego de hacer todas estas instalaciones ingresamos a postgres para crear la base de datos Transito.
+```
+psql -U postgres
+create database base_transito owner postgres:
+``` 
+9) Luego de hacer todas estas instalaciones ingresamos a postgres para crear la base de datos Transito.
+```
+psql -U postgres
+create database base_transito owner postgres:
+``` 
+
+10) Importamos la base de datos teniendo el sql.
+```
+psql -U postgres -W -h localhost base_transito < /home/paola/base-respaldo-sql
+``` 
+
+### 4. Creación del proyecto en Django:
+
+11) 
+```
+psql -U postgres
+create database base_transito owner postgres:
+``` 
