@@ -6,7 +6,7 @@
 
 ### 2. Objetivo:
 
-Tener en cuenta los pasos a seguir para la elaboración de cualquier proyecto, en nuestro caso el proyecto final de esta materia y así aprender y no tener dificultad alguna. 
+Tener en cuenta los pasos a seguir para la elaboración de cualquier proyecto, en nuestro caso el proyecto final de la materia que se esta cursando y así aprender para no tener dificultad alguna. 
 
 ### 3. Proceso de Desarrollo:
 
@@ -121,7 +121,7 @@ python manage.py runserver
 ``` 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen10.png)
 
-18) Imagen donde migramos y todo sale con exito.
+18) Imagen donde migramos y todo sale con éxito.
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen8.png)
 
@@ -130,5 +130,7 @@ python manage.py runserver
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen12.png)
 
+20) Podemos ingresar al cualquier de las entidades en este caso vehiculos.
 
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/tablavehiculos)
 
