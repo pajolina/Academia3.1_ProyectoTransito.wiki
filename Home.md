@@ -12,21 +12,40 @@ Tener en cuenta los pasos a seguir para la elaboración de cualquier proyecto, e
 
  Antes de realizar debemos realizar varios pasos e instalar postresql 
 
-1. Instalación de Base de datos Postgres.
+1) Instalación de Base de datos Postgres.
 
 ```
 sudo apt-­get install  postgresql
 ``` 
-2. Instalación de  Python
-  ```sudo apt-get update
+2) Instalación de  Python.
+
+```
+sudo apt-get update
      sudo apt-get install python.dev
      sudo apt-get install python.dev tools
      sudo apt-get install python-setuptools
 ```
-3. Para la creación de entorno virtual instalamos
- ```
+3) Para la creación de entorno virtual instalamos
+```
 sudo easy_install pip
 sudo pip install virtualenv
+sudo easy_install virtualenv
 ```
- nos ubicamos en la terminal en la ruta donde queremos crear nuestro entorno virtual y ejecutamos:
-virtualenv proyecto
+4) Se crea una carpeta en su pc para luego crear un entorno con el siguientes comandos. 
+```
+virtualenv  /home/paola/entorno/entorno1
+
+```
+
+5) Para activa el entorno. 
+```
+source  /home/paola/entorno/entorno1/bin/activate 
+Nota para desactivarlo colocar el comando deactivate
+
+```
+6) Dentro del entorno instalar. 
+```
+pip install django==1.8
+pip install ipython
+pip install psycopg2
+```
