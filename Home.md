@@ -35,9 +35,8 @@ sudo easy_install virtualenv
 ```
 virtualenv  /home/paola/entorno/entorno1
 ```
-imagen1
 
-
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen1.png)
 
 5) Para activa el entorno. 
 ```
@@ -61,7 +60,7 @@ psql -U postgres
 create database base_transito owner postgres:
 ``` 
 
-(imagen2)
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen2.png)
 
 9) Importamos la base de datos teniendo el sql.
 ```
