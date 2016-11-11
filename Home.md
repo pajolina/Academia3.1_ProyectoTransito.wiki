@@ -35,7 +35,9 @@ sudo easy_install virtualenv
 ```
 virtualenv  /home/paola/entorno/entorno1
 ```
-![](https://www.dropbox.com/home/imagenesgithub?preview=imagen1.png)
+imagen1
+
+
 
 5) Para activa el entorno. 
 ```
