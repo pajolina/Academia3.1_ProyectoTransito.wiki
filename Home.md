@@ -66,7 +66,8 @@ create database base_transito owner postgres:
 ```
 psql -U postgres -W -h localhost base_transito < /home/paola/base-respaldo-sql
 ``` 
-(imagen3)
+![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen3.png)
+
 ### 4. Creación del proyecto en Django:
 
 10) Activado el entorno ingresamos a la carpeta misdjangos donde tendremos el proyecto y ejecutamos el siguiente comando.
