@@ -39,10 +39,11 @@ virtualenv  /home/paola/misentornos/entorno1
 5) Para activa el entorno. 
 ```
 source  /home/paola/misentornos/entorno1/bin/activate 
-**Nota:** para desactivarlo colocar el comando deactivate
 ```
+**Nota:** para desactivarlo colocar el comando deactivate
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen1.png)
+
 6) Dentro del entorno instalar ipython y Django. 
 ```
 pip install django==1.8
@@ -89,28 +90,28 @@ python manage.py inspectdb > mimodelo.py
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen9.png)
 
 
-14) Creamos las Aplicación en este caso se llama autos.
+13) Creamos las Aplicación en este caso se llama autos.
 ```
 python manage.py startapp autos
 ``` 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen5.png)
 
-15) La aplicación autos ya creada dentro del proyecto transito_ec
+14) La aplicación autos ya creada dentro del proyecto transito_ec
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen11.png)
 
-16) Copiamos el mimodelo.py en el models.py de la Aplicacion (autos).
+15) Copiamos el mimodelo.py en el models.py de la Aplicacion (autos).
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen7.png)
 
 
-17) Agregamos la Aplicación autos en el archivo settings.py del proyecto transito_ec.
+16) Agregamos la Aplicación autos en el archivo settings.py del proyecto transito_ec.
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen6.png)
 
 
 
-18) Inspeccionamos a la base de datos con los siguientes comandos.
+17) Inspeccionamos a la base de datos con los siguientes comandos.
 
 ```
 python manage.py makemigrations autos
@@ -123,7 +124,7 @@ python manage.py runserver
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen8.png)
 
 
-19) En el navegador se presenta al admin con las entidades.
+18) En el navegador se presenta al admin con las entidades.
 
 ![](https://github.com/alcidestc/imagenes/blob/master/imagenes%20de%20github/imagen12.png)
 
