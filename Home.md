@@ -10,7 +10,7 @@ Tener en cuenta los pasos a seguir para la elaboración de cualquier proyecto, e
 
 ### 3. Proceso de Desarrollo:
 
- Antes de realizar debemos realizar varios pasos e instalar postresql 
+Para realizar el proceso de desarrollo del proyecto debemos seguir los siguientes comandos:
 
 1) Instalación de Base de datos Postgres.
 
