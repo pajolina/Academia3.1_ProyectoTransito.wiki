@@ -40,7 +40,7 @@ virtualenv  /home/paola/entorno/entorno1
 5) Para activa el entorno. 
 ```
 source  /home/paola/entorno/entorno1/bin/activate 
-Nota para desactivarlo colocar el comando deactivate
+# Nota para desactivarlo colocar el comando deactivate
 
 ```
 6) Dentro del entorno instalar ipython y Django. 
