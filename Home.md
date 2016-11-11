@@ -61,8 +61,6 @@ create database base_transito owner postgres:
 
 (imagen1)
 
-``` 
-
 9) Importamos la base de datos teniendo el sql.
 ```
 psql -U postgres -W -h localhost base_transito < /home/paola/base-respaldo-sql
