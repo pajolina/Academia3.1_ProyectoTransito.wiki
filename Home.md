@@ -110,6 +110,8 @@ imagen10
 imagen8
 
 17) En el navegador se presenta al admin con las entidades.
+
 imagen12
 
-![](home:///home/paola/imagenes%20de%20github/imagen1.png)
+![](https://lh3.googleusercontent.com/jVS_YAAwzgugkwJeix4pnJLWSqJ-PWTVfIf4BC-8ZsHpS2erBNOGo6uDd8CMSJmCjqpInQ=s133)
+
