@@ -34,13 +34,13 @@ sudo easy_install virtualenv
 4) Se crea una carpeta en su pc para luego crear un entorno con el siguientes comandos. 
 ```
 virtualenv  /home/paola/entorno/entorno1
-
 ```
+(imagen1)
 
 5) Para activa el entorno. 
 ```
 source  /home/paola/entorno/entorno1/bin/activate 
-# Nota para desactivarlo colocar el comando deactivate
+**Nota:** para desactivarlo colocar el comando deactivate
 
 ```
 6) Dentro del entorno instalar ipython y Django. 
@@ -59,13 +59,13 @@ psql -U postgres
 create database base_transito owner postgres:
 ``` 
 
-(imagen1)
+(imagen2)
 
 9) Importamos la base de datos teniendo el sql.
 ```
 psql -U postgres -W -h localhost base_transito < /home/paola/base-respaldo-sql
 ``` 
-
+(imagen3)
 ### 4. Creación del proyecto en Django:
 
 10) Activado el entorno ingresamos a la carpeta misdjangos donde tendremos el proyecto y ejecutamos el siguiente comando.
@@ -74,24 +74,28 @@ django-admin startproject transito_ec
 ```
 11) Configuramos la base de datos en el settings.py.
   
-imagen
+imagen4
 
 12) Con este comando inspectdb realiza una introspección de la base de datos a la que apunta tu archivo de configuración en este caso mimodelo.py
 
 ```
 python manage.py inspectdb > mimodelo.py
 ``` 
+imagen9
 
-13) Creamos las Aplicación en es caso se llama autos.
+imagen11
+13) Creamos las Aplicación en este caso se llama autos.
 ```
 python manage.py startapp autos
 ``` 
+
+imagen5
 14) Agregamos la Aplicación en el settings.py.
 
-imagen
+imagen6
 
 15) Copiamos el mimodelo.py en el models.py de la Aplicacion (autos).
-imagen
+imagen7
 
 16) Inspeccionamos a la base de datos con los siguientes comandos.
 
@@ -101,5 +105,7 @@ python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
 ``` 
+imagen10
+imagen8
 17) En el navegador se presenta al admin con las entidades.
-imagen
+imagen12
