@@ -68,7 +68,7 @@ vs = Vehiculos.objects.filter(id_prov = provincia).count()
 ```
 ![](https://github.com/pajolina/imagenes-shell/blob/master/imagenesshell/sacalaprovincialoja52.png)
 
-11)
+11) En la consulta filtramos el nombre de la provincia y el número de vehículos 
 ```
  provincias = Provincias.objects.all()
 for p in provincias:
@@ -79,7 +79,9 @@ for p in provincias:
 print diccionario
 print lista
 ```
-12) 
+![](https://github.com/pajolina/imagenes-shell/blob/master/imagenesshell/sacarnum_vehiculosyprovincias.png)
+
+12) Con esta consulta sacamos todos los objetos de la clase Clasevehiculo y la descripción 
 ```
 clases = Clasevehiculo.objects.all()
 for c in clases:
@@ -87,13 +89,15 @@ for c in clases:
 for c in clases:
     print c.descripcion
 ```
+![](https://github.com/pajolina/imagenes-shell/blob/master/imagenesshell/descripcion12.png)
+
 13) 
 ```
 vs = Vehiculos.objects.filter(idprov = provincia, idclasev__descripcion__startswith="A").count()
 provincias = Provincias.objects.get(pk=5)
 vs
 ```
-14) 
+14) Se filtra el nombre del tipo de vehículo y el número 
 ```
 tipos = Tipovehiculo.objects.all()
 vs = vehiculos.objects.all()
@@ -105,4 +109,4 @@ for t in tipos:
     print diccionario
     lista = []
 ```
-
+![](https://github.com/pajolina/imagenes-shell/blob/master/imagenesshell/tiposvehiculos.png)
