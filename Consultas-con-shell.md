@@ -91,7 +91,7 @@ for c in clases:
 ```
 ![](https://github.com/pajolina/imagenes-shell/blob/master/imagenesshell/descripcion12.png)
 
-13) 
+13) Consultamos filtrando el id de provincia, idclase del vehículo y la descripción con la letra A  
 ```
 vs = Vehiculos.objects.filter(idprov = provincia, idclasev__descripcion__startswith="A").count()
 provincias = Provincias.objects.get(pk=5)
